@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { BUSINESS_HOURS } from '../lib/siteConfig'
 import styles from './About.module.css'
 
 export default function About() {
@@ -20,7 +21,7 @@ export default function About() {
         </div>
         <div className={styles.hours}>
           <span>Мы открыты</span>
-          <span>08:00 — 21:00</span>
+          <span>{BUSINESS_HOURS}</span>
         </div>
       </div>
 
@@ -29,6 +30,7 @@ export default function About() {
           src="/images/counter.jpg"
           alt="Прилавок кофейни Просвет"
           fill
+          sizes="(max-width: 900px) 100vw, 50vw"
           style={{ objectFit: 'cover', objectPosition: 'center top' }}
         />
       </div>

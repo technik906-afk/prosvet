@@ -9,6 +9,7 @@ export default function Bakery() {
           src="/images/bakery-display.jpg"
           alt="Прилавок с хлебом и выпечкой"
           fill
+          priority
           style={{ objectFit: 'cover', objectPosition: 'center' }}
         />
         <div className={styles.overlay} />

@@ -15,10 +15,13 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 60)
+    const onScroll = () => {
+      const s = window.scrollY > 60
+      if (s !== scrolled) setScrolled(s)
+    }
     window.addEventListener('scroll', onScroll)
     return () => window.removeEventListener('scroll', onScroll)
-  }, [])
+  }, [scrolled])
 
   // Блокируем скролл страницы когда меню открыто
   useEffect(() => {
@@ -28,11 +31,9 @@ export default function Header() {
 
   const closeMenu = () => setMenuOpen(false)
 
-  const headerClass = [
-    styles.header,
-    scrolled ? styles.scrolled : '',
-    menuOpen ? styles.menuOpen : '',
-  ].join(' ')
+  const headerClass = [styles.header, scrolled && styles.scrolled, menuOpen && styles.menuOpen]
+    .filter(Boolean)
+    .join(' ')
 
   return (
     <>

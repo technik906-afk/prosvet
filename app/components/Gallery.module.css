@@ -83,10 +83,9 @@
 
   .item:nth-child(3) {
     grid-row: auto;
-    aspect-ratio: 1 / 1;
   }
 
   .item {
-    aspect-ratio: 1 / 1 !important;
+    aspect-ratio: 1 / 1;
   }
 }

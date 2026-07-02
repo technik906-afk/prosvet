@@ -36,7 +36,7 @@
 /* Sticky category tabs */
 .tabs {
   position: sticky;
-  top: 60px;
+  top: var(--header-height);
   z-index: 10;
   background: var(--cream);
   border-bottom: 1px solid var(--border);
@@ -94,10 +94,6 @@
   margin-bottom: 32px;
 }
 
-.items {
-  display: flex;
-  flex-direction: column;
-}
 
 .item {
   display: flex;
@@ -142,7 +138,7 @@
   }
 
   .tabs {
-    top: 54px;
+    top: var(--header-height-mobile);
     padding: 0 8px;
   }
 

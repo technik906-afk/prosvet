@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { SITE_TAGLINE } from '../lib/siteConfig'
 import styles from './page.module.css'
 
 export const metadata = {
@@ -77,7 +78,7 @@ export default function MenuPage() {
         />
         <div className={styles.heroOverlay} />
         <div className={styles.heroText}>
-          <p className={styles.heroLabel}>кофейня · пекарня</p>
+          <p className={styles.heroLabel}>{SITE_TAGLINE}</p>
           <h1 className={styles.heroTitle}>Меню</h1>
         </div>
       </section>
