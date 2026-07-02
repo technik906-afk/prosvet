@@ -18,10 +18,10 @@
 }
 
 .logo {
-  font-family: var(--font-heading), Georgia, serif;
+  font-family: var(--font-commissioner), sans-serif;
   font-size: 28px;
-  font-weight: 400;
-  letter-spacing: 0.06em;
+  font-weight: 300;
+  letter-spacing: 0.1em;
   color: var(--white);
   transition: color 0.3s ease;
   position: relative;

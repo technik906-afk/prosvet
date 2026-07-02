@@ -26,7 +26,6 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: auto auto;
   gap: 12px;
   max-width: 1200px;
   margin: 0 auto;
@@ -37,32 +36,15 @@
   overflow: hidden;
 }
 
-.item:nth-child(1) {
-  aspect-ratio: 3 / 4;
-}
+/* Строка 1: портрет | квадрат (прижат вниз) | портрет */
+.item:nth-child(1) { aspect-ratio: 2 / 3; }
+.item:nth-child(2) { aspect-ratio: 1 / 1; align-self: end; }
+.item:nth-child(3) { aspect-ratio: 2 / 3; }
 
-.item:nth-child(2) {
-  aspect-ratio: 1 / 1;
-  align-self: end;
-}
-
-.item:nth-child(3) {
-  aspect-ratio: 3 / 4;
-  grid-row: span 2;
-}
-
-.item:nth-child(4) {
-  aspect-ratio: 1 / 1;
-}
-
-.item:nth-child(5) {
-  aspect-ratio: 3 / 4;
-}
-
-.item:nth-child(6) {
-  aspect-ratio: 1 / 1;
-  align-self: start;
-}
+/* Строка 2: квадрат (прижат вверх) | портрет | квадрат (прижат вверх) */
+.item:nth-child(4) { aspect-ratio: 1 / 1; align-self: start; }
+.item:nth-child(5) { aspect-ratio: 2 / 3; }
+.item:nth-child(6) { aspect-ratio: 1 / 1; align-self: start; }
 
 .item img {
   transition: transform 0.6s ease;

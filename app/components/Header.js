@@ -38,7 +38,7 @@ export default function Header() {
   return (
     <>
       <header className={headerClass}>
-        <a href="#" className={styles.logo} onClick={closeMenu}>просвет</a>
+        <a href="/" className={styles.logo} onClick={closeMenu}>просвет</a>
 
         <nav className={styles.nav}>
           {navLinks.map((link) => (
