@@ -1,0 +1,161 @@
+.hero {
+  position: relative;
+  height: 40vh;
+  min-height: 280px;
+  display: flex;
+  align-items: flex-end;
+  padding: 48px;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20,12,6,0.75) 0%, rgba(20,12,6,0.2) 100%);
+}
+
+.heroText {
+  position: relative;
+  z-index: 1;
+  color: var(--white);
+}
+
+.heroLabel {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+
+.heroTitle {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(48px, 7vw, 80px);
+  font-weight: 300;
+}
+
+/* Sticky category tabs */
+.tabs {
+  position: sticky;
+  top: 60px;
+  z-index: 10;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  flex-shrink: 0;
+  padding: 16px 28px;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--brown-mid);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--brown);
+  border-bottom-color: var(--border);
+}
+
+/* Menu content */
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+}
+
+.category {
+  padding-top: 72px;
+  scroll-margin-top: 130px;
+}
+
+.categoryTitle {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 400;
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+.categoryLine {
+  width: 40px;
+  height: 1px;
+  background: var(--accent);
+  margin-bottom: 32px;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.itemLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemName {
+  font-size: 17px;
+  color: var(--brown);
+}
+
+.itemDesc {
+  font-size: 13px;
+  color: var(--brown-mid);
+}
+
+.itemPrice {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 20px;
+  color: var(--brown);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 32px 24px;
+  }
+
+  .tabs {
+    top: 54px;
+    padding: 0 8px;
+  }
+
+  .tab {
+    padding: 14px 16px;
+    font-size: 11px;
+  }
+
+  .content {
+    padding: 0 24px 60px;
+  }
+
+  .category {
+    scroll-margin-top: 110px;
+  }
+}
